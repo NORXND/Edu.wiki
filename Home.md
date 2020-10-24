@@ -12,4 +12,6 @@ Nie musisz znać się na technologi, by korzystać z Edu! Na podstawie zwykłych
 # Poznaj Edu!
 ## Przejdź tutaj by rozpocząć pracę z Edu:
 * Dla nauczyciela
+  * [Jeśli nie umiesz kożystać z Discord'a](https://github.com/NORXND/Edu/wiki/Jak-ko%C5%BCysta%C4%87-z-Discord'a)
+  * Jeśli umiesz kożystać z Discord'a
 * Dla programisty
