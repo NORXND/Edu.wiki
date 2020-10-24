@@ -1,9 +1,10 @@
-# Poniżej znajdują się łącza do stron pomocy Discord'a.
 _Dla: Nauczyciela_
 
 _Platforma: Discord_
 
 ***
+
+# Poniżej znajdują się łącza do stron pomocy Discord'a.
 
 **Strony które nie występują w języku Polskim zostały przetłumaczone automatycznie!**
 
