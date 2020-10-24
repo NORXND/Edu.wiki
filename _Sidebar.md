@@ -1,1 +1,2 @@
 # Dla nauczyciela
+## Discord
