@@ -4,7 +4,7 @@ _Platforma: Discord_
 
 ***
 
-# Umiesz już kożystać z Discord'a? Teraz czat dodać Edu do twojego serwera!
+# Umiesz już korzystać z Discord'a? Teraz czat dodać Edu do twojego serwera!
 ## Dodawanie Edu do serwera
 
 **Podążaj za wskazówkami, by dodać Edu do twojego serwera!**
@@ -12,7 +12,7 @@ _Platforma: Discord_
 1. Wejdź w [link](https://discord.com/oauth2/authorize?client_id=763797566935662602&permissions=8&scope=bot) służący do autoryzacji Edu
 2. Wybierz klasę, po czym kliknij "Kontynuuj".
 
-![Muszisz mieć już założony serwer Discord dla swojej klasy!](https://i.imgur.com/3GZxnMO.png)
+![Musisz mieć już założony serwer Discord dla swojej klasy!](https://i.imgur.com/3GZxnMO.png)
 
 3. Zaznaczasz okienko "Administrator" (Musi być na niebiesko) i klikasz "Autoryzuj".
 4. Wypełnij reCaptha.
