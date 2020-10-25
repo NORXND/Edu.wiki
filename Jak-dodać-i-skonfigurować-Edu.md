@@ -35,6 +35,22 @@ Zobacz jak to zrobić na [tym filmiku](https://i.imgur.com/fuIMa9w.mp4). Pamięt
 
 1. Wybierz automatyczną konfigurację, po czym czekaj na dalsze polecenia (Może to zająć ok. minuty)
 
-[Jeśli po minucie nic się nie wydarzy, spróbuj ponownie.](https://i.imgur.com/oJGfJIc.png)
+![Jeśli po minucie nic się nie wydarzy, spróbuj ponownie.](https://i.imgur.com/oJGfJIc.png)
 
-2. 
+2. Musisz dodać kanały przedmiotów. Postępuj według instrukcji.
+
+![Przykład](https://i.imgur.com/6x5ydIx.png)
+
+3. Następnie dodaj kanały głosowe niezbędne do komunikacji.
+
+![Przykład](https://i.imgur.com/D2coznF.png)
+
+4. Teraz możesz dać każdemu jego role.
+
+Ja dostanę "Wychowawce" (Administrator)
+
+![Jak to zrobić?](https://i.imgur.com/Jl87URt.png)
+
+Inny nauczyciel może dostać rolę "Nauczyciel".
+
+**Gratulację! Możesz już używać Edu!**
