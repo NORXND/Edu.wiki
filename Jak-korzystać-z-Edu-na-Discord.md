@@ -15,3 +15,14 @@ Argument - Daje Edu dodatkowe informacje
 
 # Lista komend i ich znaczenie
 
+## Komendy główne
+
+* edu:help - Komenda pomocy, dopisek nauczyciel powoduje wyświetlenie komend administracyjnych.
+
+## Komendy administracyjne
+
+* edu:zablokuj _UŻYTKOWNIK_ - Wyrzuca i blokuje użytkownika z serwera
+
+* edu:wyrzuć _UŻYTKOWNIK_ - Wyrzuca użytkownika z serwera. Może on ponownie dołączyć
+
+* edu:usuń _LICZBA_ - Usuwa liczbę wiadomości na kanale.
