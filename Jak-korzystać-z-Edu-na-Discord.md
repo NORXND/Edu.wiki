@@ -19,6 +19,8 @@ Argument - Daje Edu dodatkowe informacje
 
 * edu:help - Komenda pomocy, dopisek nauczyciel powoduje wyświetlenie komend administracyjnych.
 
+* edu:wps _NAZWA_ - Szuka artykułu na Wikipedii
+
 ## Komendy administracyjne
 
 * edu:zablokuj _UŻYTKOWNIK_ - Wyrzuca i blokuje użytkownika z serwera
