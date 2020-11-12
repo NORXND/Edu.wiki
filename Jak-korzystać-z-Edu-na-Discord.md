@@ -14,3 +14,4 @@ Komenda - Mówi Edu co ma zrobić
 Argument - Daje Edu dodatkowe informacje
 
 # Lista komend i ich znaczenie
+
